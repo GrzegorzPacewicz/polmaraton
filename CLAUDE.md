@@ -21,7 +21,7 @@ js/
   plans/
     index.js            — rejestr planów (id, name, load) + DEFAULT_PLAN
     maraton-2027.js     — AKTUALNY plan: Maraton Juranda (Daniels VDOT 40, start 4.04.2027, cel ok. 3:50)
-                          PISANY RĘCZNIE ze źródła plan-maraton.md — 5-dniowy (generator jest 4-dniowy, nie dotyczy)
+                          GENEROWANY: `python3 tools/gen-maraton.py` z plan-maraton.md — nie edytować ręcznie
     warszawa-2027.js    — nieaktywny (półmaraton warszawski); wypisany z index.js, plik zostaje
     gdansk-2026.js      — archiwum (wynik 1:50:21, cel spełniony)
   state.js              — loadPlan, getPlan, getOtherPlans, getCurrentWeekIdx, getDaysTo, getDone, saveDone
@@ -32,7 +32,8 @@ CONTEXT.md              — kontekst biegowy użytkownika (VDOT, starty, zasady 
 plan_gdanski_2026.html  — oryginał (backup, nie ruszać)
 plan-maraton.md         — ŹRÓDŁO aktualnego planu maratońskiego (jedyne aktualne)
 plan-polmaraton.md      — źródło nieaktywnego planu warszawskiego (nieaktualne)
-tools/gen-plan.py       — generator (4-dniowy, pod półmaraton); nieużywany dla maratonu
+tools/gen-maraton.py    — generator maraton-2027.js (etykiety tygodni, typy, meta w bloku USTAWIENIA)
+tools/gen-plan.py       — generator warszawa-2027.js (4-dniowy, półmaraton)
 ```
 
 ## Struktura danych
@@ -58,7 +59,8 @@ Każdy plan to plik `js/plans/<id>.js` z `meta` i `phases`. Nowy plan = nowy pli
 Bez `quality` (Gdańsk) działa stara logika `.key` (Czw + Nd w test/start).
 
 Maraton Juranda 2027: p1 wprowadzenie (B1–B8, 4 dni), p2 Faza I (T1–T6), p3 Faza II (T7–T12), p4 Faza III (T13–T18).
-  Od T1 (30.11) 5 dni: meta.quality `{Śr:'J1', Sob:'J2'}` (długi w sobotę, niedziela wolna). Wprowadzenie p1: quality `{}`, sesja J we wtorek (B3–B8). Start 10 km w niedzielę T10, maraton w niedzielę T18.
+  Od T1 (30.11) 5 dni: meta.quality `{Śr:'J1', Sob:'J2'}` (długi w sobotę, niedziela wolna). Wprowadzenie p1: quality `{}`, sesja J we wtorek = J1 (B3–B8), test 5 km w Nd = J2.
+  Starty w niedzielę = J2: 10 km (T10), Półmaraton Warszawa 14.03 (T15), maraton (T18). Klucz „zrobione”: `done_maraton-2027`.
 Półmaraton Warszawski 2027 (nieaktywny): p1 baza (B1–B8), p2 Faza II (T1–T6), p3 Faza III (T7–T12), p4 Faza IV (T13–T18).
 Gdańsk 2026: p1 (T1–T6), p2 (T7), p3 (T8–T12), p4 (T13–T14), p5 (T15–T16), p6 regeneracja (T17–T18).
 

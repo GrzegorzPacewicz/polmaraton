@@ -1,8 +1,3 @@
-// Maraton Juranda 2027 (Lipowiec, 4.04.2027). Daniels, VDOT 40, cel ok. 3:50.
-// Źródło treningów: plan-maraton.md (jedyne aktualne). Plik pisany ręcznie —
-// generator tools/gen-plan.py jest 4-dniowy (pod półmaraton), ten plan ma 5 dni.
-// Wprowadzenie B1–B8: 4 dni (wt/czw/sob/nd). Od 30.11: 5 dni, J1 środa, J2 sobota.
-
 export const meta = {
   id: "maraton-2027",
   name: "Maraton Juranda 2027",
@@ -15,85 +10,166 @@ export const meta = {
     Sob: "J2",
   },
   stats: [
-    { label: "Start", value: "04.04.2027" },
-    { label: "Cel", value: "ok. 3:50", accent: true },
-    { label: "Tygodnie", value: "8 + 18" },
-    { label: "Szczyt", value: "~60 km" },
+    {
+      label: "Start",
+      value: "04.04.2027",
+    },
+    {
+      label: "Cel",
+      value: "ok. 3:50",
+      accent: true,
+    },
+    {
+      label: "Tygodnie",
+      value: "8 + 18",
+    },
+    {
+      label: "Kilometraż",
+      value: "42 → 60 km",
+    },
   ],
   legend: [
     {
       title: "Założenia",
-      html: "<p>Plan prowadzi do Maratonu Juranda w Lipowcu w niedzielę 4 kwietnia 2027 r.: 8 tygodni wprowadzenia z regeneracją i lekką jakością (od 5 października), potem 18 tygodni planu Danielsa (od 30 listopada).</p>",
+      html: "<p>Format: rozgrzewka + część główna (tempo) + schłodzenie (przerwa). Tempa w min/km; przy rytmach R czas odcinka.</p><p>Cel: maraton ok. 3:50 (M 5:26/km). Tempa korygujesz po teście 5 km (29.11) i starcie 10 km (7.02).</p>",
       facts: [
         {
-          label: "Punkt wyjścia",
-          text: "VDOT 40 (maraton ~3:49 w tempie M 5:26), obecnie 35–40 km tygodniowo.",
+          label: "Do 29.11 (wprowadzenie)",
+          text: "wt / czw / sob / nd, bieg długi w niedzielę.",
         },
         {
-          label: "Wprowadzenie (do 29.11)",
-          text: "4 dni: wtorek, czwartek, sobota, niedziela. Bieg długi w niedzielę, jedna sesja J we wtorek.",
-        },
-        {
-          label: "5 dni biegowych (od 30.11)",
-          text: "wtorek (BS + PB), środa (<span class=\"q-tag q-tag-j1\">J1</span>), czwartek (BS + technika), piątek (BS, od T6), sobota (<span class=\"q-tag q-tag-j2\">J2</span>). Poniedziałek i niedziela wolne. Daniels nie przypisuje treningów do dni — układ jest dowolny.",
-        },
-        {
-          label: "Sesje J (jakościowe)",
-          text: "środa = <span class=\"q-tag q-tag-j1\">J1</span> (próg P, interwały I lub rytmy R), sobota = <span class=\"q-tag q-tag-j2\">J2</span> (bieg długi BD albo długi z odcinkami M). Wtorek i piątek to spokojne BS z przebieżkami, czwartek BS + technika.",
+          label: "Od 30.11",
+          text: "Pn wolne · Wt BS + PB · Śr <span class=\"q-tag q-tag-j1\">J1</span> (P / I / R) · Czw BS + technika · Pt BS (od T6, poza lżejszymi tygodniami) · Sob <span class=\"q-tag q-tag-j2\">J2</span> (BD lub długi z M) · Nd wolne.",
         },
         {
           label: "Kilometraż",
-          text: "od ok. 42 km do szczytu ok. 60 km, z lżejszym tygodniem co 3–4 tygodnie (T4, T9, T13, T17).",
+          text: "od ok. 42 do ok. 60 km, lżejsze tygodnie: T4, T9, T13, T17.",
         },
         {
-          label: "Cel",
-          text: "maraton <strong>ok. 3:50</strong> (VDOT 40 → M 5:26 → ~3:49). Pierwsze 5 km ok. 5:30/km. Tempa korygujesz po teście 5 km (29.11) i starcie kontrolnym 10 km (7.02).",
+          label: "Limity Danielsa",
+          text: "M maks. ok. 90 min (16 km), P do ok. 10% tygodnia, I do ok. 8% tygodnia.",
         },
         {
-          label: "Technika (czwartki)",
-          text: "po BS: skip A, skip C, skip B, wieloskoki — każde 2×30 m.",
+          label: "Technika w czwartki po BS",
+          text: "skip A, skip C, skip B, wieloskoki – każde 2×30 m.",
         },
       ],
       callout: {
-        title: "Odstępstwo od Danielsa: biegi długie do 30 km",
-        text: "u Danielsa najdłuższy bieg to maks. 150 min (ok. 23–24 km), tu długie sięgają 30 km (13.03) — moja decyzja, nie reguła. 30 km biegnij naprawdę spokojnie. Pozostałe limity trzymam: odcinki M maks. ok. 90 min (16 km), próg P do ok. 10% tygodnia, interwały I do ok. 8%.",
+        title: "Świadome odstępstwo",
+        text: "biegi długie do 30 km (6.03), choć u Danielsa maks. 150 min (ok. 23–24 km). 30 km biegnij naprawdę spokojnie.",
       },
     },
     {
       title: "Zasady i korekty",
       rules: [
-        { num: "1", label: "Brakuje czasu", text: "najpierw rezygnujesz z piątkowego BS, potem skracasz czwartkowe BS. <span class=\"q-tag q-tag-j1\">J1</span> (środa) i <span class=\"q-tag q-tag-j2\">J2</span> (sobota) robisz zawsze. Sesję J możesz przesunąć o 1–2 dni, ale między J1 a J2 zawsze min. 1 dzień spokojny; nie nadrabiasz w kolejnym tygodniu." },
-        { num: "2", label: "Nie przyspieszasz", text: "I i R biegasz dokładnie w tempie z tabeli, także w dobry dzień. Trudność zmieniasz długością przerwy, nie tempem." },
-        { num: "3", label: "Choroba lub przerwa", text: "do 5 dni wracasz do planu. Po 6–28 dniach powtarzasz ostatni ukończony tydzień i biegasz na tempach o 1–2 punkty VDOT niższych." },
-        { num: "4", label: "Przemęczenie", text: "(ciężkie nogi kilka dni z rzędu, tętno spoczynkowe wyższe o 5+ uderzeń): najbliższą sesję J zamieniasz na BS." },
-        { num: "5", label: "Nowy VDOT", text: "tempa podnosisz tylko po wyniku z zawodów lub teście, najwcześniej co 4–6 tygodni." },
-        { num: "6", label: "Wiatr, upał, górki", text: "trzymasz wysiłek, a nie tempo. Na BS możesz biec wolniej niż 6:45." },
-        { num: "7", label: "Siła i paliwo", text: "w dni wolne 2× w tygodniu 20–30 min ćwiczeń ogólnorozwojowych. Na długich ćwiczysz picie i żele w tempie M — to element treningu maratońskiego." },
+        {
+          num: "1",
+          label: "Brakuje czasu",
+          text: "najpierw rezygnujesz z piątkowego BS, potem skracasz czwartkowe BS. <span class=\"q-tag q-tag-j1\">J1</span> (środa) i <span class=\"q-tag q-tag-j2\">J2</span> (sobota) robisz zawsze. Sesję J możesz przesunąć o 1–2 dni, ale między <span class=\"q-tag q-tag-j1\">J1</span> a <span class=\"q-tag q-tag-j2\">J2</span> zawsze min. 1 dzień spokojny; nie nadrabiasz w kolejnym tygodniu.",
+        },
+        {
+          num: "2",
+          label: "Nie przyspieszasz",
+          text: "I i R dokładnie w tempie z tabeli. Trudność zmieniasz długością przerwy.",
+        },
+        {
+          num: "3",
+          label: "Choroba lub przerwa",
+          text: "do 5 dni wracasz do planu. Po 6–28 dniach powtarzasz ostatni ukończony tydzień i biegasz na tempach o 1–2 punkty VDOT niższych.",
+        },
+        {
+          num: "4",
+          label: "Przemęczenie",
+          text: "(ciężkie nogi kilka dni, tętno spoczynkowe +5): najbliższą sesję J zamieniasz na BS.",
+        },
+        {
+          num: "5",
+          label: "Nowy VDOT",
+          text: "tylko po zawodach lub teście, najwcześniej co 4–6 tygodni.",
+        },
+        {
+          num: "6",
+          label: "Wiatr, upał, górki",
+          text: "trzymasz wysiłek, nie tempo. BS może być wolniej niż 6:45.",
+        },
+        {
+          num: "7",
+          label: "Siła",
+          text: "w dni wolne 2× w tygodniu 20–30 min ćwiczeń ogólnorozwojowych.",
+        },
       ],
     },
     {
       title: "Tempa treningowe (VDOT 40)",
-      html: "<p>Wszystkie treningi biegasz na tych tempach, dopóki nowy wynik nie podniesie VDOT. W maratonie najważniejsze jest tempo <strong>M</strong>. Wartości przybliżone, z tabel Danielsa.</p>",
       cards: [
-        { cls: "card-bs", abbr: "BS / BD", name: "E", desc: "Tempo /km: 6:05–6:45<br>Limit wg Danielsa: bieg długi maks. 150 min; w tym planie długie do 30 km" },
-        { cls: "card-m", abbr: "M", name: "maraton", desc: "Tempo /km: ok. 5:26<br>Tempo docelowe maratonu (~3:49); odcinki M maks. ok. 90 min (16 km)" },
-        { cls: "card-tp", abbr: "P", name: "próg", desc: "Tempo /km: ok. 5:06<br>1000 m ≈ 5:06, 1600 m ≈ 8:10<br>Limit: ok. 10% tygodnia, maks. 60 min" },
-        { cls: "card-i", abbr: "I", name: "interwał", desc: "Tempo /km: ok. 4:40<br>800 m ≈ 3:44, 1000 m ≈ 4:40, 1200 m ≈ 5:36<br>Limit: odcinek maks. 5 min; ok. 8% tygodnia" },
-        { cls: "card-r", abbr: "R", name: "rytm", desc: "Tempo /km: ok. 4:25<br>200 m ≈ 53 s, 400 m ≈ 1:46" },
-        { cls: "card-p", abbr: "PB", name: "przebieżki", desc: "Tempo /km: ok. 4:25 (swobodnie, nie sprint)<br>Odcinki 20 s, przerwa min. 60 s truchtem" },
+        {
+          cls: "card-bs",
+          abbr: "BS / BD",
+          name: "bieg spokojny / długi (E)",
+          desc: "Tempo /km: 6:05–6:45",
+        },
+        {
+          cls: "card-m",
+          abbr: "M",
+          name: "maraton",
+          desc: "Tempo /km: 5:26",
+        },
+        {
+          cls: "card-tp",
+          abbr: "P",
+          name: "próg",
+          desc: "Tempo /km: 5:06",
+        },
+        {
+          cls: "card-i",
+          abbr: "I",
+          name: "interwał",
+          desc: "Tempo /km: 4:40",
+        },
+        {
+          cls: "card-r",
+          abbr: "R",
+          name: "rytm",
+          desc: "Tempo /km: 4:25 (200 m 53 s, 400 m 1:46)",
+        },
+        {
+          cls: "card-p",
+          abbr: "PB",
+          name: "przebieżki",
+          desc: "przebieżki 20 s",
+        },
       ],
-      after: "<p>Każdy trening jakościowy ma rozpisaną całość: rozgrzewka BS (3–4,5 km), część główna z tempem w nawiasie i schłodzenie BS (1,5–2,5 km). Przerwy przy P to stanie lub marsz, przy I i R trucht.</p>",
+      after: "<p>Po starcie 10 km (7.02) przelicz VDOT i od T11 biegaj na nowych tempach, w tym na nowym tempie M.</p>",
+    },
+    {
+      title: "Strategia na maraton",
+      html: "<p>tempo M z VDOT po starcie 10 km (VDOT 40 ≈ 5:26/km, ok. 3:49). Pierwsze 5 km ok. 5:30/km, potem równo w tempie M do 35. km, końcówka według sił. Na starcie ustaw się w strefie swojego tempa i nie goń tłumu.</p><p>Po maratonie 1–2 tygodnie tylko krótko i spokojnie, potem przygotowania do jesiennego półmaratonu w Gdańsku.</p>",
     },
   ],
   paces: {
     label: "Tempa VDOT 40",
-    note: "(maraton ~3:49, M 5:26)",
+    note: "(Maraton Juranda, cel ok. 3:50)",
     chips: [
-      { cls: "pace-bs", text: "BS/BD 6:05–6:45" },
-      { cls: "pace-m", text: "M ~5:26" },
-      { cls: "pace-tp", text: "P ~5:06" },
-      { cls: "pace-i", text: "I ~4:40" },
-      { cls: "pace-r", text: "R ~4:25" },
+      {
+        cls: "pace-bs",
+        text: "BS/BD 6:05–6:45",
+      },
+      {
+        cls: "pace-m",
+        text: "M 5:26",
+      },
+      {
+        cls: "pace-tp",
+        text: "P 5:06",
+      },
+      {
+        cls: "pace-i",
+        text: "I 4:40",
+      },
+      {
+        cls: "pace-r",
+        text: "R 4:25",
+      },
     ],
   },
 };
@@ -101,7 +177,8 @@ export const meta = {
 export const phases = [
   {
     id: "p1",
-    quality: {},
+    quality: {
+    },
     icon: "🧱",
     title: "Wprowadzenie — regeneracja i lekka jakość",
     dates: "5.10 – 29.11.2026",
@@ -111,7 +188,8 @@ export const phases = [
         label: "Regeneracja · ok. 32 km",
         dates: "5–11.10",
         typ: "regen",
-        quality: {},
+        quality: {
+        },
         days: {
           Pn: null,
           Wt: "5–6 km BS bardzo luźno (6:30–6:45)",
@@ -127,7 +205,8 @@ export const phases = [
         label: "Regeneracja · ok. 36 km",
         dates: "12–18.10",
         typ: "regen",
-        quality: {},
+        quality: {
+        },
         days: {
           Pn: null,
           Wt: "8 km BS (6:05–6:45)",
@@ -143,7 +222,9 @@ export const phases = [
         label: "Podbiegi · ok. 39 km",
         dates: "19–25.10",
         typ: "bud",
-        quality: { Wt: "J2" },
+        quality: {
+          Wt: "J1",
+        },
         days: {
           Pn: null,
           Wt: "4,5 km BS + 8 podbiegów + 2,5 km BS\n(przerwa: zejście marszem; przy zmęczonych łydkach zakończ na 6)",
@@ -159,7 +240,9 @@ export const phases = [
         label: "P 3 km · ok. 41 km",
         dates: "26.10–1.11",
         typ: "bud",
-        quality: { Wt: "J2" },
+        quality: {
+          Wt: "J1",
+        },
         days: {
           Pn: null,
           Wt: "4,5 km BS + 3 km P (5:06) + 2,5 km BS\n(ciągły bieg progowy)",
@@ -175,7 +258,9 @@ export const phases = [
         label: "R 8×200 m · ok. 39 km",
         dates: "2–8.11",
         typ: "bud",
-        quality: { Wt: "J2" },
+        quality: {
+          Wt: "J1",
+        },
         days: {
           Pn: null,
           Wt: "3 km BS + 8×200 m R (53 s) + 1,5 km BS\n(przerwa 200 m trucht, ok. 1:30)",
@@ -191,7 +276,9 @@ export const phases = [
         label: "P 4 km · ok. 44 km",
         dates: "9–15.11",
         typ: "bud",
-        quality: { Wt: "J2" },
+        quality: {
+          Wt: "J1",
+        },
         days: {
           Pn: null,
           Wt: "4,5 km BS + 4 km P (5:06) + 2,5 km BS\n(ciągły bieg progowy)",
@@ -207,7 +294,9 @@ export const phases = [
         label: "Podbiegi + R · ok. 44 km",
         dates: "16–22.11",
         typ: "bud",
-        quality: { Wt: "J2" },
+        quality: {
+          Wt: "J1",
+        },
         days: {
           Pn: null,
           Wt: "4,5 km BS + 10 podbiegów (80–100 m, łagodna górka) + 6×200 m R (53 s) + 2,5 km BS\n(przerwa: po podbiegu zejście marszem; po R 200 m trucht, ok. 1:30)",
@@ -223,7 +312,10 @@ export const phases = [
         label: "Lżejszy · test 5 km · ok. 35 km",
         dates: "23–29.11",
         typ: "test",
-        quality: { Wt: "J2", Nd: "J1" },
+        quality: {
+          Wt: "J1",
+          Nd: "J2",
+        },
         days: {
           Pn: null,
           Wt: "4,5 km BS + 2×2 km P (5:06) + 2,5 km BS\n(przerwa 1 min marsz)",
@@ -231,7 +323,7 @@ export const phases = [
           Czw: "7 km BS (6:05–6:45) + 6 PB",
           Pt: null,
           Sob: "5 km BS (6:05–6:45) + 4 PB",
-          Nd: "<strong>TEST 5 km:</strong> 2,5 km BS + 4 PB + 5 km na maksa (start ok. 4:50/km)\n+ 1,5 km truchtu",
+          Nd: "TEST 5 km: 2,5 km BS + 4 PB + 5 km na maksa (start ok. 4:50/km) + 1,5 km truchtu",
         },
       },
     ],
@@ -251,7 +343,7 @@ export const phases = [
           Pn: null,
           Wt: "8 km BS (6:05–6:45) + 6 PB",
           Śr: "3 km BS + 3×1,6 km P (5:06) + 1,5 km BS\n(przerwa 1 min marsz)",
-          Czw: "8 km BS (6:05–6:45) + technika",
+          Czw: "8 km BS (6:05–6:45)",
           Pt: null,
           Sob: "16 km BD (6:05–6:45)",
           Nd: null,
@@ -266,7 +358,7 @@ export const phases = [
           Pn: null,
           Wt: "8 km BS (6:05–6:45) + 6 PB",
           Śr: "3 km BS + 8×200 m R (53 s) + 1,5 km BS\n(przerwa 200 m trucht, ok. 1:30)",
-          Czw: "9 km BS (6:05–6:45) + technika",
+          Czw: "9 km BS (6:05–6:45)",
           Pt: null,
           Sob: "10 km BS + 6 km M (5:26) + 1,5 km BS\n(bez przerw)",
           Nd: null,
@@ -281,7 +373,7 @@ export const phases = [
           Pn: null,
           Wt: "8 km BS (6:05–6:45) + 6 PB",
           Śr: "3 km BS + 4 km P (5:06) + 1,5 km BS\n(ciągły bieg progowy)",
-          Czw: "9 km BS (6:05–6:45) + technika",
+          Czw: "9 km BS (6:05–6:45)",
           Pt: null,
           Sob: "18 km BD (6:05–6:45)",
           Nd: null,
@@ -289,14 +381,14 @@ export const phases = [
       },
       {
         id: "T4",
-        label: "Lżejszy (święta) · R 6×400 m · ok. 38 km",
+        label: "Lżejszy · R 6×400 m · ok. 38 km",
         dates: "21–27.12",
         typ: "regen",
         days: {
           Pn: null,
           Wt: "7 km BS (6:05–6:45) + 6 PB",
           Śr: "3 km BS + 6×400 m R (1:46) + 1,5 km BS\n(przerwa 400 m trucht, ok. 3 min)",
-          Czw: "7 km BS (6:05–6:45) + technika",
+          Czw: "7 km BS (6:05–6:45)",
           Pt: null,
           Sob: "14 km BD (6:05–6:45)",
           Nd: null,
@@ -311,7 +403,7 @@ export const phases = [
           Pn: null,
           Wt: "8 km BS (6:05–6:45) + 6 PB",
           Śr: "3 km BS + 4×1,6 km P (5:06) + 1,5 km BS\n(przerwa 1 min marsz)",
-          Czw: "9 km BS (6:05–6:45) + technika",
+          Czw: "9 km BS (6:05–6:45)",
           Pt: null,
           Sob: "19 km BD (6:05–6:45)",
           Nd: null,
@@ -326,7 +418,7 @@ export const phases = [
           Pn: null,
           Wt: "9 km BS (6:05–6:45) + 6 PB",
           Śr: "3 km BS + 10×200 m R (53 s) + 1,5 km BS\n(przerwa 200 m trucht, ok. 1:30)",
-          Czw: "9 km BS (6:05–6:45) + technika",
+          Czw: "9 km BS (6:05–6:45)",
           Pt: "5 km BS (6:05–6:45)",
           Sob: "10 km BS + 8 km M (5:26) + 1,5 km BS\n(bez przerw)",
           Nd: null,
@@ -342,14 +434,14 @@ export const phases = [
     weeks: [
       {
         id: "T7",
-        label: "Pierwsze I 5×1 km · BD 22 km · ok. 58 km",
+        label: "I 5×1 km · BD 22 km · ok. 58 km",
         dates: "11–17.01",
         typ: "jak",
         days: {
           Pn: null,
           Wt: "9 km BS (6:05–6:45) + 6 PB",
           Śr: "3 km BS + 5×1 km I (4:40) + 1,5 km BS\n(przerwa 3 min trucht)",
-          Czw: "9 km BS (6:05–6:45) + technika",
+          Czw: "9 km BS (6:05–6:45)",
           Pt: "6 km BS (6:05–6:45)",
           Sob: "22 km BD (6:05–6:45)",
           Nd: null,
@@ -364,7 +456,7 @@ export const phases = [
           Pn: null,
           Wt: "9 km BS (6:05–6:45) + 6 PB",
           Śr: "3 km BS + 2×3,2 km P (5:06) + 1,5 km BS\n(przerwa 2 min marsz)",
-          Czw: "9 km BS (6:05–6:45) + technika",
+          Czw: "9 km BS (6:05–6:45)",
           Pt: "6 km BS (6:05–6:45)",
           Sob: "8 km BS + 12 km M (5:26) + 1,5 km BS\n(bez przerw)",
           Nd: null,
@@ -372,14 +464,14 @@ export const phases = [
       },
       {
         id: "T9",
-        label: "Lżejszy · P 3×1,6 km · BD 20 km · ok. 46 km",
+        label: "Lżejszy · BD 20 km · ok. 46 km",
         dates: "25–31.01",
         typ: "regen",
         days: {
           Pn: null,
           Wt: "8 km BS (6:05–6:45) + 6 PB",
           Śr: "3 km BS + 3×1,6 km P (5:06) + 1,5 km BS\n(przerwa 1 min marsz)",
-          Czw: "8 km BS (6:05–6:45) + technika",
+          Czw: "8 km BS (6:05–6:45)",
           Pt: null,
           Sob: "20 km BD (6:05–6:45)",
           Nd: null,
@@ -387,18 +479,21 @@ export const phases = [
       },
       {
         id: "T10",
-        label: "Lżejszy · start kontrolny 10 km · ok. 46 km",
+        label: "Start kontrolny 10 km · ok. 46 km",
         dates: "1–7.02",
         typ: "test",
-        quality: { Śr: "J1", Nd: "J2" },
         days: {
           Pn: null,
           Wt: "8 km BS (6:05–6:45) + 6 PB",
           Śr: "3 km BS + 4×1 km I (4:40) + 1,5 km BS\n(przerwa 3 min trucht)",
-          Czw: "8 km BS (6:05–6:45) + technika",
+          Czw: "8 km BS (6:05–6:45)",
           Pt: null,
-          Sob: "5 km BS (6:05–6:45) + 4 PB",
-          Nd: "<strong>start 10 km (7.02):</strong> 3 km BS + 4 PB + 10 km od 5:00/km, końcówka na maksa\n+ 1,5 km truchtu",
+          Sob: "5 km BS + 4 PB",
+          Nd: "start 10 km (3 km BS + 4 PB + 10 km od 5:00/km, końcówka na maksa + 1,5 km truchtu)",
+        },
+        quality: {
+          Śr: "J1",
+          Nd: "J2",
         },
       },
       {
@@ -410,7 +505,7 @@ export const phases = [
           Pn: null,
           Wt: "9 km BS (6:05–6:45) + 6 PB",
           Śr: "3 km BS + 6×1 km I (4:40) + 1,5 km BS\n(przerwa 3 min trucht)",
-          Czw: "9 km BS (6:05–6:45) + technika",
+          Czw: "9 km BS (6:05–6:45)",
           Pt: null,
           Sob: "26 km BD (6:05–6:45)",
           Nd: null,
@@ -425,7 +520,7 @@ export const phases = [
           Pn: null,
           Wt: "9 km BS (6:05–6:45) + 6 PB",
           Śr: "3 km BS + 3×3,2 km P (5:06) + 1,5 km BS\n(przerwa 2 min marsz)",
-          Czw: "9 km BS (6:05–6:45) + technika",
+          Czw: "9 km BS (6:05–6:45)",
           Pt: "6 km BS (6:05–6:45)",
           Sob: "6 km BS + 14 km M (5:26) + 1,5 km BS\n(bez przerw)",
           Nd: null,
@@ -441,14 +536,14 @@ export const phases = [
     weeks: [
       {
         id: "T13",
-        label: "Lżejszy · P 5×1 km · BD 22 km · ok. 48 km",
+        label: "Lżejszy · BD 22 km · ok. 48 km",
         dates: "22–28.02",
         typ: "regen",
         days: {
           Pn: null,
           Wt: "8 km BS (6:05–6:45) + 6 PB",
           Śr: "3 km BS + 5×1 km P (5:06) + 1,5 km BS\n(przerwa 1 min marsz)",
-          Czw: "8 km BS (6:05–6:45) + technika",
+          Czw: "8 km BS (6:05–6:45)",
           Pt: null,
           Sob: "22 km BD (6:05–6:45)",
           Nd: null,
@@ -456,46 +551,50 @@ export const phases = [
       },
       {
         id: "T14",
-        label: "P 4,8 + 3,2 km · 16 km M (próba generalna) · ok. 59 km",
+        label: "P 4,8 + 3,2 km · BD 30 km · ok. 60 km",
         dates: "1–7.03",
         typ: "szczyt",
         days: {
           Pn: null,
           Wt: "9 km BS (6:05–6:45) + 6 PB",
           Śr: "3 km BS + 4,8 km P (5:06) + 3,2 km P (5:06) + 1,5 km BS\n(przerwa 3 min trucht)",
-          Czw: "9 km BS (6:05–6:45) + technika",
-          Pt: "6 km BS (6:05–6:45)",
-          Sob: "4 km BS + 16 km M (5:26) + 1,5 km BS (bez przerw)\n— próba generalna: żele, picie, buty startowe",
+          Czw: "8 km BS (6:05–6:45)",
+          Pt: null,
+          Sob: "30 km BD (6:15–6:45, ok. 3:10–3:15; żele co 40–45 min)",
           Nd: null,
         },
       },
       {
         id: "T15",
-        label: "I 5×1 km · BD 30 km · ok. 58 km",
+        label: "Półmaraton Warszawa (próba) · ok. 51 km",
         dates: "8–14.03",
-        typ: "szczyt",
+        typ: "test",
         days: {
           Pn: null,
-          Wt: "9 km BS (6:05–6:45) + 6 PB",
-          Śr: "3 km BS + 5×1 km I (4:40) + 1,5 km BS\n(przerwa 3 min trucht)",
-          Czw: "8 km BS (6:05–6:45) + technika",
+          Wt: "8 km BS (6:05–6:45) + 6 PB",
+          Śr: "3 km BS + 3×1,6 km P (5:06) + 1,5 km BS\n(przerwa 1 min marsz)",
+          Czw: "7 km BS (6:05–6:45)",
           Pt: null,
-          Sob: "30 km BD (6:15–6:45, ok. 3:10–3:15)\n(żele co 40–45 min)",
-          Nd: null,
+          Sob: "3–4 km BS + 4 PB",
+          Nd: "PÓŁMARATON WARSZAWA – 2 km BS + 4 PB, potem 15 km M (5:26) + 6,1 km P (5:06), 1 km truchtu (próba generalna: żele, buty, strategia; cel ok. 1:49–1:53)",
+        },
+        quality: {
+          Śr: "J1",
+          Nd: "J2",
         },
       },
       {
         id: "T16",
-        label: "P 3×3,2 km · BD 20 km · ok. 58 km",
+        label: "P 3×1,6 km · BD 18 km · ok. 47 km",
         dates: "15–21.03",
         typ: "jak",
         days: {
           Pn: null,
-          Wt: "9 km BS (6:05–6:45) + 6 PB",
-          Śr: "3 km BS + 3×3,2 km P (5:06) + 1,5 km BS\n(przerwa 2 min marsz)",
-          Czw: "9 km BS (6:05–6:45) + technika",
+          Wt: "6 km BS bardzo luźno (6:30–6:45)",
+          Śr: "3 km BS + 3×1,6 km P (5:06) + 1,5 km BS\n(przerwa 1 min marsz)",
+          Czw: "8 km BS (6:05–6:45)",
           Pt: "5 km BS (6:05–6:45)",
-          Sob: "20 km BD (6:05–6:45)",
+          Sob: "18 km BD (6:05–6:45)",
           Nd: null,
         },
       },
@@ -508,7 +607,7 @@ export const phases = [
           Pn: null,
           Wt: "8 km BS (6:05–6:45) + 6 PB",
           Śr: "3 km BS + 4×1,6 km P (5:06) + 1,5 km BS\n(przerwa 1 min marsz)",
-          Czw: "8 km BS (6:05–6:45) + technika",
+          Czw: "8 km BS (6:05–6:45)",
           Pt: null,
           Sob: "3 km BS + 10 km M (5:26) + 1,5 km BS\n(bez przerw)",
           Nd: null,
@@ -516,18 +615,21 @@ export const phases = [
       },
       {
         id: "T18",
-        label: "Tydzień startowy · MARATON · ok. 24 km + maraton",
+        label: "Tydzień startowy · ok. 24 + maraton",
         dates: "29.03–4.04",
         typ: "start",
-        quality: { Wt: "J1", Nd: "J2" },
         days: {
           Pn: null,
           Wt: "3 km BS + 3×1,6 km P (5:06) + 1,5 km BS\n(przerwa 2 min marsz)",
           Śr: "6 km BS (6:05–6:45)",
           Czw: "5 km BS (6:05–6:45) + 4 PB",
           Pt: null,
-          Sob: "3 km BS (6:05–6:45) + 4 PB",
-          Nd: "<strong>MARATON 42,2 km (4.04)</strong>\npierwsze 5 km ok. 5:30/km, potem równo w tempie M (5:26) do 35. km, końcówka wg sił",
+          Sob: "3 km BS + 4 PB",
+          Nd: "MARATON 42,2 km",
+        },
+        quality: {
+          Wt: "J1",
+          Nd: "J2",
         },
       },
     ],

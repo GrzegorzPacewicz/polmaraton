@@ -16,6 +16,7 @@ Odpowiadaj po polsku, zwięźle. Jestem biegaczem amatorem, trenuję metodą Jac
 ## Starty
 - **4.04.2027: maraton, cel ok. 3:50** (M 5:26/km). Pierwsze 5 km ok. 5:30/km.
 - 29.11.2026: test 5 km. 7.02.2027: start kontrolny 10 km. Po każdym przeliczam VDOT i tempa.
+- 14.03.2027: półmaraton w Warszawie jako próba generalna – 15 km M + ok. 6 km P, cel ok. 1:49–1:53 (nie na maksa).
 - Jesień 2027: półmaraton w Gdańsku.
 
 ## Plan (szczegóły w plan-maraton.md)
@@ -23,7 +24,7 @@ Odpowiadaj po polsku, zwięźle. Jestem biegaczem amatorem, trenuję metodą Jac
 - Od 30.11, 18 tygodni: Pn wolne · Wt BS + PB · Śr J1 (P / I / R) · Czw BS + technika · Pt BS (od T6, poza lżejszymi tyg.) · Sob J2 (BD lub długi z M) · Nd wolne.
   - Faza I (T1–T6, 30.11–10.01): próg P, rytmy R, pierwsze odcinki M.
   - Faza II (T7–T12, 11.01–21.02): interwały I, dłuższy próg, BD do 26 km; start 10 km 7.02.
-  - Faza III (T13–T18, 22.02–4.04): M do 16 km (próba generalna 6.03), 30 km BD (13.03), taper, start.
+  - Faza III (T13–T18, 22.02–4.04): 30 km BD (6.03), półmaraton Warszawa 14.03 jako próba generalna, 18 km BD (20.03), taper, start.
 - Kilometraż 42 → ok. 60 km, lżejsze tygodnie T4, T9, T13, T17.
 - Odstępstwo od Danielsa (moja decyzja): biegi długie do 30 km, choć u niego maks. 150 min.
 - Gdy wypada dzień: najpierw odpuszczam piątek, potem skracam czwartek. J1 i J2 zawsze; można przesunąć o 1–2 dni, nie nadrabiam.
@@ -41,3 +42,6 @@ Odpowiadaj po polsku, zwięźle. Jestem biegaczem amatorem, trenuję metodą Jac
 ## Dotychczas
 - 20.10: podbiegi 7–8 × ok. 110 m (4:23–4:36/km), równo do końca.
 - 27.10: 4,5 km BS + 3 km P (ok. 5:05) + schłodzenie; tętno na progu do ok. 175 – za ciepło ubrany.
+- 8.11: 15,3 km BD – pierwsza połowa 6:21, druga 5:56 (śr. tętno 143, w drugiej połowie 140–150). Tempo ok. 6:00 jest dla mnie spokojne.
+- 10.11: 3 km P po 5:04 (tętno ok. 150–165) + 4. km 4:53 (tętno do 175). Próg najpewniej ok. 4:55–5:00; do testu P biegam ok. 5:00 (4:58–5:05), równo, bez przyspieszania na końcu.
+- Garmin szacuje próg 4:53 przy 161 bpm i pułap 49 – traktuję orientacyjnie, tempa zmieniam tylko po teście.

@@ -10,7 +10,7 @@ const BADGE_MAP = {
   jak:   ['badge-jak','Jakościowy'],
   bud:   ['badge-bud','Budowanie'],
   szczyt:['badge-szczyt','Szczyt'],
-  test:  ['badge-test','🏁 Test 10K'],
+  test:  ['badge-test','🏁 Test'],
   start: ['badge-start','🏁 Start'],
 };
 
