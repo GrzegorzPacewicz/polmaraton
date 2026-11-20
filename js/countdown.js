@@ -1,7 +1,13 @@
-import { getDaysTo } from './state.js';
+import { getCountdowns } from './state.js';
 
 export function updateCountdown() {
-  const days = getDaysTo();
-  document.getElementById('cd-days').textContent  = days;
-  document.getElementById('cd-weeks').textContent = Math.ceil(days / 7);
+  document.getElementById('countdowns').innerHTML = getCountdowns().map(c => `
+    <div class="countdown${c.main ? '' : ' secondary'}">
+      <div class="cd-label">${c.label}</div>
+      <div class="cd-num">${c.days}</div>
+      <div class="cd-unit">dni</div>
+      <div class="cd-sep">·</div>
+      <div class="cd-num">${Math.ceil(c.days / 7)}</div>
+      <div class="cd-unit">tyg</div>
+    </div>`).join('');
 }

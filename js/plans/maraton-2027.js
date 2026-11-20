@@ -9,6 +9,12 @@ export const meta = {
     Śr: "J1",
     Sob: "J2",
   },
+  countdowns: [
+    {
+      label: "do Półmaratonu Warszawskiego",
+      date: "2027-03-14",
+    },
+  ],
   stats: [
     {
       label: "Start",

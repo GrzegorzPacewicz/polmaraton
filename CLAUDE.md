@@ -47,7 +47,8 @@ Każdy plan to plik `js/plans/<id>.js` z `meta` i `phases`. Nowy plan = nowy pli
   legend:[{title, html?, facts?:[{label,text}], rules?:[{num,label,text}],
            callout?:{title,text}, cards?:[{cls,abbr,name,desc}], after?}],  // sekcje legendy (w tej kolejności)
   paces:{label,note,chips:[{cls,text}]},
-  quality?: {Wt:'J2', Czw:'J3', Nd:'J1'} }  // sesje jakościowe → .key (pomarańczowa góra) + tło .q-j1/.q-j2/.q-j3
+  quality?: {Wt:'J2', Czw:'J3', Nd:'J1'},
+  countdowns?: [{label, date:'RRRR-MM-DD'}] }  // dodatkowe odliczania (pomarańczowe), znikają po dacie  // sesje jakościowe → .key (pomarańczowa góra) + tło .q-j1/.q-j2/.q-j3
 // faza (quality nadpisuje meta.quality, {} = brak sesji J)
 { id:'p1'..'p6', icon, title, dates, recovery?: true /* numeracja po starcie */, quality?, weeks:[...] }
 // tydzień

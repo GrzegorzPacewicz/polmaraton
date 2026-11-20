@@ -37,8 +37,16 @@ export function getCurrentWeekIdx() {
   return diff < 0 ? -1 : Math.floor(diff / 7);
 }
 
-export function getDaysTo() {
-  return Math.max(0, Math.ceil((parseDate(plan.meta.raceDate) - today()) / 86400000));
+export function getDaysTo(date = plan.meta.raceDate) {
+  return Math.max(0, Math.ceil((parseDate(date) - today()) / 86400000));
+}
+
+// Główny start + dodatkowe odliczania z meta.countdowns (po dacie znikają)
+export function getCountdowns() {
+  const extra = (plan.meta.countdowns || [])
+    .filter(c => parseDate(c.date) >= today())
+    .map(c => ({ label: c.label, days: getDaysTo(c.date), main: false }));
+  return [{ label: 'do startu', days: getDaysTo(), main: true }, ...extra];
 }
 
 function storageKey() {

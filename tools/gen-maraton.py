@@ -31,6 +31,7 @@ META = dict(
     planStart=PLAN_START.isoformat(),
     raceDate='2027-04-04',
     quality={'Śr': 'J1', 'Sob': 'J2'},
+    countdowns=[dict(label='do Półmaratonu Warszawskiego', date='2027-03-14')],
     stats=[
         dict(label='Start', value='04.04.2027'),
         dict(label='Cel', value='ok. 3:50', accent=True),

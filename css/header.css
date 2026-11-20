@@ -62,11 +62,18 @@ h1 em {
 .meta-value.accent { color: var(--cyan); }
 
 /* ── COUNTDOWN ── */
+.countdowns {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
 .countdown {
   display: flex;
   align-items: center;
   gap: 6px;
-  margin-top: 20px;
   padding: 12px 18px;
   background: var(--cyan-dim);
   border: 1px solid rgba(0,212,255,0.2);
@@ -95,6 +102,21 @@ h1 em {
   color: var(--subtle);
   margin: 0 4px;
 }
+
+.cd-label {
+  font-size: 10px;
+  color: var(--muted);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 2px;
+  max-width: 110px;
+}
+
+.countdown.secondary {
+  background: var(--orange-dim);
+  border-color: rgba(255,107,53,0.2);
+}
+.countdown.secondary .cd-num { color: var(--orange); font-size: 30px; }
 
 /* ── PLAN NAV ── */
 .plan-nav {
