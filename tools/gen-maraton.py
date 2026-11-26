@@ -27,19 +27,19 @@ META = dict(
     id='maraton-2027',
     name='Maraton Juranda 2027',
     title='Maraton<br><em>Juranda</em> 2027',
-    eyebrow='Lipowiec, 4.04.2027 · Daniels, VDOT 40',
+    eyebrow='Lipowiec, 4.04.2027 · Daniels, VDOT 41',
     planStart=PLAN_START.isoformat(),
     raceDate='2027-04-04',
     quality={'Śr': 'J1', 'Sob': 'J2'},
     countdowns=[dict(label='do Półmaratonu Warszawskiego', date='2027-03-14')],
     stats=[
         dict(label='Start', value='04.04.2027'),
-        dict(label='Cel', value='ok. 3:50', accent=True),
+        dict(label='Cel', value='3:45–3:50', accent=True),
         dict(label='Tygodnie', value='8 + 18'),
         dict(label='Kilometraż', value='42 → 60 km'),
     ],
 )
-PACES_NOTE = '(Maraton Juranda, cel ok. 3:50)'
+PACES_NOTE = '(Maraton Juranda, cel ok. 3:45–3:50)'
 
 # (nagłówek sekcji w .md, id fazy, ikona, tytuł, daty, czy tygodnie bazowe)
 PHASES = [
@@ -68,7 +68,7 @@ TYP = {'4': 'regen', '9': 'regen', '13': 'regen', '17': 'regen',
 WEEK_QUALITY = {'10': {'Śr': 'J1', 'Nd': 'J2'}, '15': {'Śr': 'J1', 'Nd': 'J2'},
                 '18': {'Wt': 'J1', 'Nd': 'J2'}}
 
-# Tempa z linii „Tempa (VDOT 40): …” → karty legendy i chipy
+# Tempa z linii „Tempa … (VDOT 41, …): …” → karty legendy i chipy
 ZONES = {
     'BS/BD': ('card-bs', 'pace-bs', 'bieg spokojny / długi (E)'),
     'M': ('card-m', 'pace-m', 'maraton'),
@@ -187,14 +187,15 @@ for line in body(zas).split('\n'):
 # Tempa
 tempa_line = intro['Tempa']
 vdot = re.search(r'VDOT \d+', tempa_line)
-zones = tempa_line.split(': ', 1)[1].split('. PB')[0]
+# nagłówek może mieć nawias z dwukropkiem w środku („(VDOT 41, test 5 km 26.11: 23:34)”)
+zones = re.match(r'Tempa[^:(]*(?:\([^)]*\))?: (.+?)\. PB', tempa_line).group(1)
 cards, chips = [], []
 for z in zones.split(' · '):
     abbr, val = z.split(' ', 1)
     card_cls, chip_cls, name = ZONES[abbr]
     cards.append(dict(cls=card_cls, abbr=abbr.replace('/', ' / '), name=name, desc=f'Tempo /km: {val}'))
     chips.append(dict(cls=chip_cls, text=f"{abbr} {val.split(' (')[0]}"))
-pb = re.search(r'PB = (.+?)\.?$', tempa_line)
+pb = re.search(r'PB = (.+?)\.(?: |$)', tempa_line)
 if pb:
     cards.append(dict(cls='card-p', abbr='PB', name='przebieżki', desc=pb.group(1)))
 
