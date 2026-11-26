@@ -2,7 +2,7 @@
 
 Strona z planami treningowymi. Obsługuje wiele planów; wybór przez `?plan=<id>`,
 bez parametru — `DEFAULT_PLAN` z `js/plans/index.js`.
-Aktualny plan: Maraton Juranda 2027 (`maraton-2027`, start 4.04.2027, cel ok. 3:50).
+Aktualny plan: Maraton Juranda 2027 (`maraton-2027`, start 4.04.2027, cel ok. 3:45–3:50, VDOT 41).
 Archiwum: Półmaraton Gdański 2026 (`gdansk-2026`, tag git `gdansk-2026`).
 Plan półmaratonu warszawskiego (`warszawa-2027.js`) jest nieaktywny — plik został
 na dysku, ale wypisany z `plans/index.js` po zmianie decyzji na maraton (29.11.2026).
@@ -20,7 +20,7 @@ css/
 js/
   plans/
     index.js            — rejestr planów (id, name, load) + DEFAULT_PLAN
-    maraton-2027.js     — AKTUALNY plan: Maraton Juranda (Daniels VDOT 40, start 4.04.2027, cel ok. 3:50)
+    maraton-2027.js     — AKTUALNY plan: Maraton Juranda (Daniels VDOT 41, start 4.04.2027, cel ok. 3:45–3:50)
                           GENEROWANY: `python3 tools/gen-maraton.py` z plan-maraton.md — nie edytować ręcznie
     warszawa-2027.js    — nieaktywny (półmaraton warszawski); wypisany z index.js, plik zostaje
     gdansk-2026.js      — archiwum (wynik 1:50:21, cel spełniony)
